@@ -35,6 +35,13 @@ jobs:
           npx cap add android
           npx cap sync android
 
+      - name: Apply the SecureShop launcher icon
+        run: |
+          cp -R resources/android/res/. android/app/src/main/res/
+          echo "icon files in the project:"
+          ls android/app/src/main/res/mipmap-xxxhdpi
+          cat android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
