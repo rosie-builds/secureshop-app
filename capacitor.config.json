@@ -1,0 +1,7 @@
+{
+  "appId": "com.secureshop.app",
+  "appName": "SecureShop",
+  "webDir": "out",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false, "backgroundColor": "#0a3a28" }
+}

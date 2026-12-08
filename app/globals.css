@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-forest-950: #06251a;
+  --color-forest-900: #082e20;
+  --color-forest-800: #0b3d2a;
+  --color-forest-700: #0f5138;
+  --color-forest-600: #14663f;
+  --color-forest-500: #1a7d4c;
+
+  --color-leaf-300: #7cf0a8;
+  --color-leaf-400: #57e389;
+  --color-leaf-500: #2ed07a;
+
+  --color-mint-50: #f4faf6;
+  --color-mint-100: #eaf6ef;
+  --color-mint-200: #dcefe4;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: #f2f6f3;
+  color: #082e20;
+  overscroll-behavior-y: none;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+.animate-pop { animation: pop 0.38s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise { animation: rise 0.32s ease both; }
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade { animation: fade 0.25s ease both; }
