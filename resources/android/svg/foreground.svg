@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#57e389"/>
+      <stop offset="0.55" stop-color="#3ad07f"/>
+      <stop offset="1" stop-color="#0b5c38"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1.8" flood-color="#04241a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#drop)" transform="translate(25.2 22.8) scale(1.2)">
+    <path d="M24 2 44 9v17c0 11-8.6 19.6-20 24C12.6 45.6 4 37 4 26V9L24 2Z" fill="url(#shield)"/>
+    <path d="M24 2 44 9v17c0 11-8.6 19.6-20 24C12.6 45.6 4 37 4 26V9L24 2Z" fill="url(#gloss)"/>
+    <path d="M24 8 38.5 13v13c0 8.2-6.2 14.6-14.5 18-8.3-3.4-14.5-9.8-14.5-18V13L24 8Z" fill="#082e20" opacity="0.30"/>
+    <circle cx="24" cy="25" r="9.6" fill="#ffffff"/>
+    <circle cx="24" cy="25" r="5.6" fill="#062a1c"/>
+    <circle cx="21.9" cy="22.9" r="1.9" fill="#ffffff" opacity="0.95"/>
+  </g>
+</svg>
